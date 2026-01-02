@@ -31,12 +31,28 @@ public class ProductDTO {
         this.pictureUrl = pictureUrl;
     }
 
+    public ProductDTO( String name, String description, double price, String size, String pictureUrl) {
+
+        this.name = name;
+        this.description = description;
+        this.price = price;
+        this.size = size;
+        this.pictureUrl = pictureUrl;
+    }
+
     public ProductDTO(Long id, String name, double price) {
         this.id = id;
         this.name = name;
         this.price = price;
 
     }
+
+    public ProductDTO(String name, double price) {
+        this.name = name;
+        this.price = price;
+
+    }
+
 
     public String getPictureUrl() {
         return pictureUrl;
