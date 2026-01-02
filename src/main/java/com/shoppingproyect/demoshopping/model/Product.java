@@ -1,9 +1,9 @@
 package com.shoppingproyect.demoshopping.model;
 
 
-import jakarta.annotation.Nullable;
 import jakarta.persistence.*;
 import org.antlr.v4.runtime.misc.NotNull;
+import org.springframework.lang.Nullable;
 
 @Entity
 public class Product{
@@ -11,11 +11,16 @@ public class Product{
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-
+    @Column(nullable = false)
     private String name;
+
     private String description;
+
+    @Column(nullable = false)
     private double price;
+
     private String size;
+
     private String pictureUrl;
 
     public  Product(){}
